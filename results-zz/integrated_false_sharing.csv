@@ -1,0 +1,7 @@
+layout,threads,final_count,correctness,time_seconds
+adjacent,1,100000000,Correct,0.0708
+padded,1,100000000,Correct,0.0680
+adjacent,2,100000000,Correct,0.0846
+padded,2,100000000,Correct,0.0353
+adjacent,4,100000000,Correct,0.0614
+padded,4,100000000,Correct,0.0263

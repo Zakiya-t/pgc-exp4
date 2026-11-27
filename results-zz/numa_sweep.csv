@@ -1,0 +1,4 @@
+configuration,threads,buffer_mb,passes,sum,time_seconds
+normal,2,512,4,33554432,0.2424
+normal,1,512,4,33554432,0.1998
+cpu_node0_memory_node0,2,512,4,33554432,0.1436
